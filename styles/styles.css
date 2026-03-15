@@ -1,0 +1,23 @@
+.tile {
+    background-color: #ffffff;
+    color: white;
+    font-weight: bold;
+}
+
+.tile-valid {
+    background-color: #63cc0c;
+    color: white;
+    font-weight: bold;
+}
+
+.tile-occupied {
+    background-color: #0e1ce4;
+    color: white;
+    font-weight: bold;
+}
+
+.tile-complete {
+    background-color: #cccf08;
+    color: white;
+    font-weight: bold;
+}
